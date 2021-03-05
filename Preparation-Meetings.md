@@ -1,0 +1,75 @@
+# Preparation Meetings
+
+## 2021-03-05
+### Participants
+* Ulrike
+* Maja
+* Xiaoming
+* Wolfgang
+* Carsten
+* Kristian
+
+### Event Date: 
+May 17/18, confirmed by all participants
+
+### Loose ends from last meeting
+#### openbis:
+* contact w/ sven (tu) and thomas (edbg)
+* not contacted ursula klingmueller yet
+* kristian contacted katharina (eth) but no answer yet
+* propose intro talk to both katherina and sven -> Wolfgang
+* Bjoern: Wolfgang will contact him
+
+#### galaxy
+* still no feedback
+
+### draft schedule
+#### Monday 17.5.
+    * 9AM Welcome, Introduction (10min)
+    * 910-940 use cases (slide deck ursula) -> map of use cases and solutions
+    * 940-1010 data management general intro 20+10
+    --> open to external
+    * 1010-1030 break
+    * 1030-1100 short intro to seek + demo
+    * 1100-1230 assignments + hands on seek -> need list of items to be covered (-> KU, CFG), use tutor breakout rooms
+    * 1230-1330 lunch 
+    * 1330-1400 intro to api
+    * 1400-1500 api hands-on
+    * 1500-1530 break
+    * 1530-1600 seek wrap up
+    
+#### Tuesday 18.5
+    * 900-945  Intro to openBIS
+    * 945-1030 
+    * 1030-1100 break
+       
+### Tasks
+* seek sandbox -> hits
+* openbis sandbox -> KU
+* coordinate w/ openbis people -> WM
+* reserve meeting rooms, announcement -> GFG
+* jupyter hub temp accounts -> CFG
+
+### Next meeting: March 19 11AM
+
+
+## 2021-01-29
+### structure of event
+### openbis
+* integration laeuft auch in HD
+* problem: daten aus openbis werden welt-sichtbar wenn entsprechender seek
+  project welt sichtbar ist
+* openbis user in tuebingen: kohlbacher, nahnsen pot. speaker fuer openbis auf workshop
+* openbis user group meetings
+* xiaoming: mehr automatik fuer openbis harvesting
+* Sessions (ueber 2 Tage)
+    * generelles DM
+    * use cases
+    * intro seek
+    * seek hands on (evtl. geteilt in modelling und experiment)
+    * intro openbis, mit schnittstelle seek (edinburgh oder eth zuerich
+      (katharina barelliari, bernd rinn))
+    * openbis hands on (tuebingen)
+    * API (evtl. seperater workshop, xiaoming)
+* TODO: Date in May
+* Next meeting: March 5, include openbis people (at least one)
