@@ -6,16 +6,23 @@
 * Caterina Barillari (SIS)
 * Priyasma
 
+### Participation/contribution to DM Workshop
+* SIS signals interest in contributing to the openbis part of the workshop
+* can contribute lectures and tutorials
+* one or two additional experienced users would be nice to have
+* openRDM.eu can support/provide cloud instance
+* klingmueller lab uses openbis (but only the "old" interface)
+* sven nansen: power user for ngs
+* kristian has openbis sandbox () but SIS would prefer using their own training servers.
+  * do not have the seek interface
 ### Varia
 * multigroup openbis instances possible but administration more complicated (customizations)
 * seek-openbis interface comes mostly from seek side (u manchester), should be covered by these people
-* caterina or priyasma could cover the intro talks and also training
-* openRDM.eu can support/provide cloud instance
-* klingmueller lab uses openbis (but only the "old" interface)
-* kristian has openbis sandbox ()
-* sven nansen: power user for ngs
 * u base: single cell facility, run openbis, also evaluated omero
 * possibly plugins exist that allow cross-db sync
+### Tasks
+- [ ] Draft program for day 2 to be discussed in meeting with HITS on coming friday.
+- [ ] Find date for joined meeting MPI+HITS+SIS
 
 
 ## 2021-03-05
