@@ -1,4 +1,22 @@
 # Preparation Meetings
+## 2021-03-16
+### Participants
+* Carsten
+* Kristian
+* Caterina Barillari (SIS)
+* Priyasma
+
+### Varia
+* multigroup openbis instances possible but administration more complicated (customizations)
+* seek-openbis interface comes mostly from seek side (u manchester), should be covered by these people
+* caterina or priyasma could cover the intro talks and also training
+* openRDM.eu can support/provide cloud instance
+* klingmueller lab uses openbis (but only the "old" interface)
+* kristian has openbis sandbox ()
+* sven nansen: power user for ngs
+* u base: single cell facility, run openbis, also evaluated omero
+* possibly plugins exist that allow cross-db sync
+
 
 ## 2021-03-05
 ### Participants
@@ -26,7 +44,7 @@ May 17/18, confirmed by all participants
 ### draft schedule
 #### Monday 17.5.
     * 9AM Welcome, Introduction (10min)
-    * 910-940 use cases (slide deck ursula) -> map of use cases and solutions
+    * 910-940 use cases  -> map of use cases and solutions
     * 940-1010 data management general intro 20+10
     --> open to external
     * 1010-1030 break
