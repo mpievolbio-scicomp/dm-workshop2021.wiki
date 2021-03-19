@@ -1,4 +1,69 @@
 # Preparation Meetings
+## 2021-03-19
+### Participants
+* Carsten
+* Kristian
+* Ulrike
+* Xiaoming
+* Maja
+* Wolfgang
+* Sven Nansen (Tuebingen)
+### OpenBIS contributions
+* Caterina Barillari and Priyasma Bhoumik offered to contribute to the workshop, both lectures and tutorials
+* Additional contributions from a "power user" of openbis would be welcome 
+* role of sven nansen: to be followed up by wolfgang, seek <-> openbis interface
+* klingmueller lab: 
+  * to be followed up by wm on monday
+* edbg (thomas): not using openbis anymore but offered to give a talk
+### Schedule
+#### Monday 17.5.
+    * 9AM Welcome, Introduction (10min)
+    * 910-940 use cases  -> map of use cases and solutions: openbis and seek: how to combine
+        * include map of openbis and seek projects at mpi evolbio
+    * 940-1010 data management general intro 20+10
+    * 1010-1030 break
+    * 1030-1100 short intro to seek + demo
+    * 1100-1230 assignments + hands on seek:
+        * Projects - Investigations - Studies - Assays
+        * Datafiles, Documents, Version control
+        * SOP
+        * Samples, sample type, strains, organisms
+        * evtl. Models (-> in theorie nachfragen)
+        * Sharing data
+        * Publishing data
+        * Workflows
+    * 1230-1330 lunch 
+    * 1330-1400 intro to api
+    * 1400-1500 api hands-on
+    * 1500-1530 break
+    * 1530-1600 wrap up and discussion
+    
+#### Tuesday 18.5
+    * 0900-0930  Intro to openBIS
+    * 0930-1000  openBIS use cases
+    * 1000-1030  break
+    * 1030-1100  openBIS demo 
+    * 1100-1230  assignments + hands on
+    * 1230-1300  lunch
+    * 1330-1500  hands on cont.
+    * 1500-1530  break
+    * 1530-1600  workshop wrap up and discussion: seek and openbis: differences, combination
+
+### Announcements etc
+* send out ann. next week
+* registration req. for hands on sessions
+* guest accounts to be communicated before workshop
+### AoB
+* Find new meeting day to allow SIS participation
+* openbis version for sandbox: 21 (to be confirmed)
+* 
+
+### Tasks
+* announcements (carsten)
+* present seek and openbis instances at mpi evolbio (carsten)
+* doodle: date for meeting
+* test data import in openbis sandbox
+
 ## 2021-03-16
 ### Participants
 * Carsten
