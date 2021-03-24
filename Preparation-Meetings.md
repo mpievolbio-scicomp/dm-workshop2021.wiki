@@ -7,7 +7,6 @@
 * Xiaoming
 * Maja
 * Wolfgang
-* Sven Nansen (Tuebingen)
 ### OpenBIS contributions
 * Caterina Barillari and Priyasma Bhoumik offered to contribute to the workshop, both lectures and tutorials
 * Additional contributions from a "power user" of openbis would be welcome 
